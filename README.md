@@ -4,6 +4,8 @@ A top-down arena shooter made with [LÖVE](https://love2d.org) 0.9.2. Fly your s
 
 **This game is unfinished.** Some features are missing or only partly working.
 
+<img src="docs/screenshot.png" alt="The ship at the centre of the wooden Castle arena, with the life bar below" width="480">
+
 ## Controls
 
 | Action | Keyboard | Gamepad |
