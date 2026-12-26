@@ -85,7 +85,7 @@ function Game:start()
 
 	self.state = 'RUNNING'
 
---	self.mainSfx:play(0.8)
+	self.mainSfx:play(0.8)
 
 	self.shadow = love.graphics.newCanvas(love.graphics.getWidth(), love.graphics.getHeight())
 end
